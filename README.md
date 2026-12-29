@@ -1,3 +1,5 @@
+Last updated: 2026-11-28
+
 # مكتبة pydantic للغة APL
 
 التحقق من البيانات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydantic`.
